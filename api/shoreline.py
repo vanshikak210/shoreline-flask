@@ -70,7 +70,10 @@ VALID_CHOICES = {"donate", "volunteer", "none"}
 
 # Shoreline admin usernames. Listing a username makes that account an admin; removing one
 # does not demote it (change its role in the database for that).
-SHORELINE_ADMIN_UIDS = frozenset({"nkasse12", "vanish", "toby"})
+# Angie Veliz's username is one of the two email-style ones; the other can be removed once confirmed.
+SHORELINE_ADMIN_UIDS = frozenset({
+    "nkasse12", "vanish", "toby", "angieveliz@shorelinecs.org", "angie.veliz@shorelinecs.org",
+})
 
 
 def role_for(uid):
