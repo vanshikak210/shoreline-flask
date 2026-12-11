@@ -34,6 +34,7 @@ from api.congrats_api import congrats_api  # Import the congrats API
 from api.profile_game import profile_game_api  # CS Pathway Game profile persistence
 from api.snapshot_proxy import snapshot_proxy
 from api.shoreline import shoreline_api
+from api.resources import resources_bp
 #from api.announcement import announcement_api ##temporary revert
 
 # database Initialization functions
@@ -96,6 +97,7 @@ app.register_blueprint(congrats_api)  # Register the congrats message API
 app.register_blueprint(profile_game_api)  # CS Pathway Game profile persistence
 app.register_blueprint(snapshot_proxy) 
 app.register_blueprint(shoreline_api)# Register the snapshot proxy API
+app.register_blueprint(resources_bp)  # Scraped public resources (ethical web scraping assignment)
 # app.register_blueprint(announcement_api) ##temporary revert
 
 # Jokes file initialization
